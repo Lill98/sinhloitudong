@@ -1,0 +1,7 @@
+tôi muốn tạo 1 trang web đơn giản có các chức năng sau:
+- Trang web sẽ tự động sinh ra câu chúc tết tự động
+- Người dùng chỉ cần nhập tên của người muốn chúc tết, và năm muốn chúc tết, trang web sẽ sinh ra câu chúc tết tương ứng
+- trang web có logo của techcombank. logo ở data/logo.jpg.
+- mục đích của trang web là giúp người dùng sinh ra câu chúc tết hay dựa trên tên, năm muốn chúc tết. trang web sẽ tinh tế gắn chương trình sinh lời tự động của techcombank. 
+- hãy bao gồm cả backend và frontend 
+- tôi muốn deploy trên railway

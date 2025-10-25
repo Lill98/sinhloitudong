@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc Tết</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <img src="data/logo.jpg" alt="Techcombank Logo" class="logo">
+        <h1>Tạo Lời Chúc Tết</h1>
+        <form id="wishForm">
+            <input type="text" id="name" placeholder="Nhập tên người nhận" required>
+            <input type="number" id="year" placeholder="Nhập năm" required>
+            <button type="submit">Tạo Lời Chúc</button>
+        </form>
+        <div id="wishResult" class="wish-result"></div>
+        <div class="techcombank-link">
+            <a href="https://techcombank.com/" target="_blank" rel="noopener noreferrer">Techcombank sinh lời tự động</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
