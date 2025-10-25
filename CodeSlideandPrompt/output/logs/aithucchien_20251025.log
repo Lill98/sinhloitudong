@@ -1,0 +1,414 @@
+2025-10-25 12:36:09 | INFO     | __main__:main:18 | ============================================================
+2025-10-25 12:36:09 | INFO     | __main__:main:19 | Starting AI Thuc Chien Example
+2025-10-25 12:36:09 | INFO     | __main__:main:20 | ============================================================
+2025-10-25 12:36:09 | INFO     | __main__:main:24 | Initializing GeminiClient...
+2025-10-25 12:36:09 | ERROR    | core.gemini:__init__:40 | API key is missing
+2025-10-25 12:36:09 | ERROR    | __main__:main:231 | Error in main: API key is required. Please set it in .env file or pass it as parameter.
+Traceback (most recent call last):
+
+  File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/main.py", line 236, in <module>
+    main()
+    └ <function main at 0x77af6971a340>
+
+> File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/main.py", line 25, in main
+    client = GeminiClient()
+             └ <class 'core.gemini.GeminiClient'>
+
+  File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/core/gemini.py", line 41, in __init__
+    raise ValueError("API key is required. Please set it in .env file or pass it as parameter.")
+
+ValueError: API key is required. Please set it in .env file or pass it as parameter.
+2025-10-25 12:36:32 | INFO     | __main__:main:18 | ============================================================
+2025-10-25 12:36:32 | INFO     | __main__:main:19 | Starting AI Thuc Chien Example
+2025-10-25 12:36:32 | INFO     | __main__:main:20 | ============================================================
+2025-10-25 12:36:32 | INFO     | __main__:main:24 | Initializing GeminiClient...
+2025-10-25 12:36:32 | INFO     | core.gemini:__init__:43 | Initializing GeminiClient with model: gemini-2.5-flash
+2025-10-25 12:36:32 | INFO     | core.gemini:__init__:51 | GeminiClient initialized successfully
+2025-10-25 12:36:32 | ERROR    | __main__:main:231 | Error in main: EOF when reading a line
+Traceback (most recent call last):
+
+  File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/main.py", line 236, in <module>
+    main()
+    └ <function main at 0x793fcebda340>
+
+> File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/main.py", line 46, in main
+    sample_input = input("\nEnter sample number (0-12): ").strip()
+
+EOFError: EOF when reading a line
+2025-10-25 12:59:21 | INFO     | __main__:main:260 | =====================================================
+2025-10-25 12:59:21 | INFO     | __main__:main:261 | Starting Presentation Asset Generation for Techcombank
+2025-10-25 12:59:21 | INFO     | __main__:main:262 | =====================================================
+2025-10-25 12:59:21 | INFO     | __main__:main:265 | Assets will be saved in: /home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/output/presentation_assets
+2025-10-25 12:59:21 | INFO     | core.gemini:__init__:43 | Initializing GeminiClient with model: gemini-2.5-flash
+2025-10-25 12:59:21 | DEBUG    | core.gemini:__init__:44 | Base URL: https://api.thucchien.ai
+2025-10-25 12:59:21 | INFO     | core.gemini:__init__:51 | GeminiClient initialized successfully
+2025-10-25 12:59:21 | INFO     | __main__:generate_slide_1_assets:13 | --- Generating assets for Slide 1: Title Slide ---
+2025-10-25 12:59:21 | INFO     | core.gemini:generate_image_gemini_content:443 | Starting Gemini generateContent image request
+2025-10-25 12:59:21 | DEBUG    | core.gemini:generate_image_gemini_content:444 | Original prompt (preview): 
+    A minimalist and elegant key visual for a corporate presentation background, celebrating the Tet holiday. The image...
+2025-10-25 13:00:26 | DEBUG    | core.gemini:generate_image_gemini_content:475 | Gemini REST response keys: ['candidates', 'usageMetadata', 'modelVersion', 'responseId']
+2025-10-25 13:00:26 | DEBUG    | core.gemini:generate_image_gemini_content:498 | Checking part 1 for inlineData, keys: ['text']
+2025-10-25 13:00:26 | DEBUG    | core.gemini:generate_image_gemini_content:498 | Checking part 2 for inlineData, keys: ['inlineData']
+2025-10-25 13:00:26 | DEBUG    | core.gemini:generate_image_gemini_content:504 | Found inlineData in part 2
+2025-10-25 13:00:26 | ERROR    | core.gemini:generate_image_gemini_content:532 | Error calling Gemini generateContent endpoint: [Errno 2] No such file or directory: './output/images/output/presentation_assets/slide_01_background.png'
+Traceback (most recent call last):
+
+  File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/generate_presentation_assets.py", line 291, in <module>
+    main()
+    └ <function main at 0x764620d6c4c0>
+
+  File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/generate_presentation_assets.py", line 271, in main
+    generate_slide_1_assets(client)
+    │                       └ <core.gemini.GeminiClient object at 0x7646237b76a0>
+    └ <function generate_slide_1_assets at 0x76462378b910>
+
+  File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/generate_presentation_assets.py", line 20, in generate_slide_1_assets
+    client.generate_image_gemini_content(
+    │      └ <function GeminiClient.generate_image_gemini_content at 0x764620d5fc70>
+    └ <core.gemini.GeminiClient object at 0x7646237b76a0>
+
+> File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/core/gemini.py", line 524, in generate_image_gemini_content
+    with open(file_path, 'wb') as f:
+              └ './output/images/output/presentation_assets/slide_01_background.png'
+
+FileNotFoundError: [Errno 2] No such file or directory: './output/images/output/presentation_assets/slide_01_background.png'
+2025-10-25 13:00:26 | ERROR    | __main__:main:288 | An error occurred during asset generation: [Errno 2] No such file or directory: './output/images/output/presentation_assets/slide_01_background.png'
+Traceback (most recent call last):
+
+  File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/generate_presentation_assets.py", line 291, in <module>
+    main()
+    └ <function main at 0x764620d6c4c0>
+
+> File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/generate_presentation_assets.py", line 271, in main
+    generate_slide_1_assets(client)
+    │                       └ <core.gemini.GeminiClient object at 0x7646237b76a0>
+    └ <function generate_slide_1_assets at 0x76462378b910>
+
+  File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/generate_presentation_assets.py", line 20, in generate_slide_1_assets
+    client.generate_image_gemini_content(
+    │      └ <function GeminiClient.generate_image_gemini_content at 0x764620d5fc70>
+    └ <core.gemini.GeminiClient object at 0x7646237b76a0>
+
+  File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/core/gemini.py", line 524, in generate_image_gemini_content
+    with open(file_path, 'wb') as f:
+              └ './output/images/output/presentation_assets/slide_01_background.png'
+
+FileNotFoundError: [Errno 2] No such file or directory: './output/images/output/presentation_assets/slide_01_background.png'
+2025-10-25 13:03:07 | INFO     | __main__:main:260 | =====================================================
+2025-10-25 13:03:07 | INFO     | __main__:main:261 | Starting Presentation Asset Generation for Techcombank
+2025-10-25 13:03:07 | INFO     | __main__:main:262 | =====================================================
+2025-10-25 13:03:07 | INFO     | __main__:main:265 | Assets will be saved in: /home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/output/presentation_assets
+2025-10-25 13:03:07 | INFO     | core.gemini:__init__:43 | Initializing GeminiClient with model: gemini-2.5-flash
+2025-10-25 13:03:07 | DEBUG    | core.gemini:__init__:44 | Base URL: https://api.thucchien.ai
+2025-10-25 13:03:07 | INFO     | core.gemini:__init__:51 | GeminiClient initialized successfully
+2025-10-25 13:03:07 | INFO     | __main__:generate_slide_1_assets:13 | --- Generating assets for Slide 1: Title Slide ---
+2025-10-25 13:03:07 | INFO     | core.gemini:generate_image_gemini_content:443 | Starting Gemini generateContent image request
+2025-10-25 13:03:07 | DEBUG    | core.gemini:generate_image_gemini_content:444 | Original prompt (preview): 
+    A minimalist and elegant key visual for a corporate presentation background, celebrating the Tet holiday. The image...
+2025-10-25 13:03:57 | DEBUG    | core.gemini:generate_image_gemini_content:475 | Gemini REST response keys: ['candidates', 'usageMetadata', 'modelVersion', 'responseId']
+2025-10-25 13:03:57 | DEBUG    | core.gemini:generate_image_gemini_content:498 | Checking part 1 for inlineData, keys: ['text']
+2025-10-25 13:03:57 | DEBUG    | core.gemini:generate_image_gemini_content:498 | Checking part 2 for inlineData, keys: ['inlineData']
+2025-10-25 13:03:57 | DEBUG    | core.gemini:generate_image_gemini_content:504 | Found inlineData in part 2
+2025-10-25 13:03:57 | INFO     | core.gemini:generate_image_gemini_content:527 | Gemini content image saved to: ./output/images/output/presentation_assets/slide_01_background.png
+2025-10-25 13:03:57 | DEBUG    | core.gemini:generate_image_gemini_content:528 | Saved image size: 1346890 bytes, mime: image/png
+2025-10-25 13:03:57 | INFO     | __main__:generate_slide_1_assets:26 | Slide 1 assets generated successfully.
+2025-10-25 13:03:57 | INFO     | __main__:generate_slide_2_assets:30 | --- Generating assets for Slide 2: Big Idea & Objectives ---
+2025-10-25 13:03:57 | INFO     | core.gemini:generate_image:301 | Starting image generation request
+2025-10-25 13:03:57 | DEBUG    | core.gemini:generate_image:302 | Original prompt: 
+    Abstract digital art, minimalist style. A gentle stream of golden light and stylized coins flow...
+2025-10-25 13:03:57 | DEBUG    | core.gemini:generate_image:303 | Model: gemini-2.5-flash-image-preview, n=1, aspect_ratio=4:3
+2025-10-25 13:03:57 | INFO     | core.gemini:generate_image:310 | Sending image generation request to API...
+2025-10-25 13:04:11 | DEBUG    | core.gemini:generate_image:320 | API response received
+2025-10-25 13:04:11 | INFO     | core.gemini:generate_image:346 | Image saved to: ./output/images/output/presentation_assets/slide_02_visual.png
+2025-10-25 13:04:11 | DEBUG    | core.gemini:generate_image:347 | Image size: 485000 bytes
+2025-10-25 13:04:11 | INFO     | __main__:generate_slide_2_assets:43 | Slide 2 assets generated successfully.
+2025-10-25 13:04:11 | INFO     | __main__:generate_slide_3_assets:47 | --- Generating assets for Slide 3: CVP ---
+2025-10-25 13:04:11 | INFO     | core.gemini:generate_image:301 | Starting image generation request
+2025-10-25 13:04:11 | DEBUG    | core.gemini:generate_image:302 | Original prompt: A simple, flat design icon. A vibrant green sprout grows from a single golden coin. The design is cl...
+2025-10-25 13:04:11 | DEBUG    | core.gemini:generate_image:303 | Model: gemini-2.5-flash-image-preview, n=1, aspect_ratio=1:1
+2025-10-25 13:04:11 | INFO     | core.gemini:generate_image:310 | Sending image generation request to API...
+2025-10-25 13:04:18 | DEBUG    | core.gemini:generate_image:320 | API response received
+2025-10-25 13:04:18 | INFO     | core.gemini:generate_image:346 | Image saved to: ./output/images/output/presentation_assets/slide_03_icon_loc_xuan.png
+2025-10-25 13:04:18 | DEBUG    | core.gemini:generate_image:347 | Image size: 951881 bytes
+2025-10-25 13:04:20 | INFO     | core.gemini:generate_image:301 | Starting image generation request
+2025-10-25 13:04:20 | DEBUG    | core.gemini:generate_image:302 | Original prompt: A simple, flat design icon. A stylized family of three figures standing together under a protective ...
+2025-10-25 13:04:20 | DEBUG    | core.gemini:generate_image:303 | Model: gemini-2.5-flash-image-preview, n=1, aspect_ratio=1:1
+2025-10-25 13:04:20 | INFO     | core.gemini:generate_image:310 | Sending image generation request to API...
+2025-10-25 13:04:30 | DEBUG    | core.gemini:generate_image:320 | API response received
+2025-10-25 13:04:30 | INFO     | core.gemini:generate_image:346 | Image saved to: ./output/images/output/presentation_assets/slide_03_icon_an_tam.png
+2025-10-25 13:04:30 | DEBUG    | core.gemini:generate_image:347 | Image size: 1068125 bytes
+2025-10-25 13:04:32 | INFO     | core.gemini:generate_image:301 | Starting image generation request
+2025-10-25 13:04:32 | DEBUG    | core.gemini:generate_image:302 | Original prompt: A simple, flat design icon. A rising bar chart with an arrow pointing upwards, with a golden coin sy...
+2025-10-25 13:04:32 | DEBUG    | core.gemini:generate_image:303 | Model: gemini-2.5-flash-image-preview, n=1, aspect_ratio=1:1
+2025-10-25 13:04:32 | INFO     | core.gemini:generate_image:310 | Sending image generation request to API...
+2025-10-25 13:04:39 | DEBUG    | core.gemini:generate_image:320 | API response received
+2025-10-25 13:04:39 | INFO     | core.gemini:generate_image:346 | Image saved to: ./output/images/output/presentation_assets/slide_03_icon_sung_tuc.png
+2025-10-25 13:04:39 | DEBUG    | core.gemini:generate_image:347 | Image size: 977138 bytes
+2025-10-25 13:04:41 | INFO     | __main__:generate_slide_3_assets:65 | Slide 3 assets generated successfully.
+2025-10-25 13:04:41 | INFO     | __main__:generate_slide_4_assets:69 | --- Generating assets for Slide 4: Target Audience ---
+2025-10-25 13:04:41 | INFO     | core.gemini:generate_image_gemini_content:443 | Starting Gemini generateContent image request
+2025-10-25 13:04:41 | DEBUG    | core.gemini:generate_image_gemini_content:444 | Original prompt (preview): Photorealistic portrait of a young, confident Vietnamese professional male in his late 20s, smiling warmly. He is in a m...
+2025-10-25 13:04:50 | DEBUG    | core.gemini:generate_image_gemini_content:475 | Gemini REST response keys: ['candidates', 'usageMetadata', 'modelVersion', 'responseId']
+2025-10-25 13:04:50 | DEBUG    | core.gemini:generate_image_gemini_content:498 | Checking part 1 for inlineData, keys: ['text']
+2025-10-25 13:04:50 | DEBUG    | core.gemini:generate_image_gemini_content:498 | Checking part 2 for inlineData, keys: ['inlineData']
+2025-10-25 13:04:50 | DEBUG    | core.gemini:generate_image_gemini_content:504 | Found inlineData in part 2
+2025-10-25 13:04:50 | INFO     | core.gemini:generate_image_gemini_content:527 | Gemini content image saved to: ./output/images/output/presentation_assets/slide_04_persona_1.png
+2025-10-25 13:04:50 | DEBUG    | core.gemini:generate_image_gemini_content:528 | Saved image size: 1454562 bytes, mime: image/png
+2025-10-25 13:04:52 | INFO     | core.gemini:generate_image_gemini_content:443 | Starting Gemini generateContent image request
+2025-10-25 13:04:52 | DEBUG    | core.gemini:generate_image_gemini_content:444 | Original prompt (preview): Photorealistic portrait of a young, happy Vietnamese family (father, mother, a 5-year-old child) celebrating Tet at home...
+2025-10-25 13:05:01 | DEBUG    | core.gemini:generate_image_gemini_content:475 | Gemini REST response keys: ['candidates', 'usageMetadata', 'modelVersion', 'responseId']
+2025-10-25 13:05:01 | DEBUG    | core.gemini:generate_image_gemini_content:498 | Checking part 1 for inlineData, keys: ['inlineData']
+2025-10-25 13:05:01 | DEBUG    | core.gemini:generate_image_gemini_content:504 | Found inlineData in part 1
+2025-10-25 13:05:01 | INFO     | core.gemini:generate_image_gemini_content:527 | Gemini content image saved to: ./output/images/output/presentation_assets/slide_04_persona_2.png
+2025-10-25 13:05:01 | DEBUG    | core.gemini:generate_image_gemini_content:528 | Saved image size: 1914912 bytes, mime: image/png
+2025-10-25 13:05:03 | INFO     | __main__:generate_slide_4_assets:86 | Slide 4 assets generated successfully.
+2025-10-25 13:05:03 | INFO     | __main__:generate_slide_5_assets:90 | --- Generating assets for Slide 5: Main Messages ---
+2025-10-25 13:05:03 | INFO     | core.gemini:generate_image:301 | Starting image generation request
+2025-10-25 13:05:03 | DEBUG    | core.gemini:generate_image:302 | Original prompt: A stylized, 3D icon of a hand placing a golden coin into a digital piggy bank that has a small green...
+2025-10-25 13:05:03 | DEBUG    | core.gemini:generate_image:303 | Model: gemini-2.5-flash-image-preview, n=1, aspect_ratio=1:1
+2025-10-25 13:05:03 | INFO     | core.gemini:generate_image:310 | Sending image generation request to API...
+2025-10-25 13:05:10 | DEBUG    | core.gemini:generate_image:320 | API response received
+2025-10-25 13:05:10 | INFO     | core.gemini:generate_image:346 | Image saved to: ./output/images/output/presentation_assets/slide_05_visual_1_lixi.png
+2025-10-25 13:05:10 | DEBUG    | core.gemini:generate_image:347 | Image size: 978382 bytes
+2025-10-25 13:05:12 | INFO     | core.gemini:generate_image:301 | Starting image generation request
+2025-10-25 13:05:12 | DEBUG    | core.gemini:generate_image:302 | Original prompt: A stylized, 3D icon of a person relaxing comfortably in a hammock, with a shield icon having a curre...
+2025-10-25 13:05:12 | DEBUG    | core.gemini:generate_image:303 | Model: gemini-2.5-flash-image-preview, n=1, aspect_ratio=1:1
+2025-10-25 13:05:12 | INFO     | core.gemini:generate_image:310 | Sending image generation request to API...
+2025-10-25 13:05:21 | DEBUG    | core.gemini:generate_image:320 | API response received
+2025-10-25 13:05:21 | INFO     | core.gemini:generate_image:346 | Image saved to: ./output/images/output/presentation_assets/slide_05_visual_2_thanhthoi.png
+2025-10-25 13:05:21 | DEBUG    | core.gemini:generate_image:347 | Image size: 985546 bytes
+2025-10-25 13:05:23 | INFO     | core.gemini:generate_image:301 | Starting image generation request
+2025-10-25 13:05:23 | DEBUG    | core.gemini:generate_image:302 | Original prompt: A stylized, 3D icon of a rocket made of golden coins taking off, leaving a trail of sparkles. The st...
+2025-10-25 13:05:23 | DEBUG    | core.gemini:generate_image:303 | Model: gemini-2.5-flash-image-preview, n=1, aspect_ratio=1:1
+2025-10-25 13:05:23 | INFO     | core.gemini:generate_image:310 | Sending image generation request to API...
+2025-10-25 13:05:29 | DEBUG    | core.gemini:generate_image:320 | API response received
+2025-10-25 13:05:29 | INFO     | core.gemini:generate_image:346 | Image saved to: ./output/images/output/presentation_assets/slide_05_visual_3_khaixuan.png
+2025-10-25 13:05:29 | DEBUG    | core.gemini:generate_image:347 | Image size: 1249997 bytes
+2025-10-25 13:05:31 | INFO     | __main__:generate_slide_5_assets:108 | Slide 5 assets generated successfully.
+2025-10-25 13:05:31 | INFO     | __main__:generate_slide_6_assets:112 | --- Generating assets for Slide 6: Social Media Ad ---
+2025-10-25 13:05:31 | INFO     | core.gemini:generate_image_gemini_content:443 | Starting Gemini generateContent image request
+2025-10-25 13:05:31 | DEBUG    | core.gemini:generate_image_gemini_content:444 | Original prompt (preview): 
+    A heartwarming, photorealistic shot of a modern Vietnamese family of three generations celebrating Tet. The grandda...
+2025-10-25 13:05:40 | DEBUG    | core.gemini:generate_image_gemini_content:475 | Gemini REST response keys: ['candidates', 'usageMetadata', 'modelVersion', 'responseId']
+2025-10-25 13:05:40 | DEBUG    | core.gemini:generate_image_gemini_content:498 | Checking part 1 for inlineData, keys: ['text']
+2025-10-25 13:05:40 | DEBUG    | core.gemini:generate_image_gemini_content:498 | Checking part 2 for inlineData, keys: ['inlineData']
+2025-10-25 13:05:40 | DEBUG    | core.gemini:generate_image_gemini_content:504 | Found inlineData in part 2
+2025-10-25 13:05:40 | INFO     | core.gemini:generate_image_gemini_content:527 | Gemini content image saved to: ./output/images/output/presentation_assets/slide_06_ad_base_image.png
+2025-10-25 13:05:40 | DEBUG    | core.gemini:generate_image_gemini_content:528 | Saved image size: 1649657 bytes, mime: image/png
+2025-10-25 13:05:40 | INFO     | __main__:generate_slide_6_assets:125 | Slide 6 assets generated successfully.
+2025-10-25 13:05:40 | INFO     | __main__:generate_slide_7_assets:129 | --- Generating assets for Slide 7: Communication Channels ---
+2025-10-25 13:05:40 | INFO     | core.gemini:generate_image:301 | Starting image generation request
+2025-10-25 13:05:40 | DEBUG    | core.gemini:generate_image:302 | Original prompt: 
+    A beautiful, elegant background for a Tet greeting card. Features traditional Vietnamese Tet pa...
+2025-10-25 13:05:40 | DEBUG    | core.gemini:generate_image:303 | Model: gemini-2.5-flash-image-preview, n=1, aspect_ratio=9:16
+2025-10-25 13:05:40 | INFO     | core.gemini:generate_image:310 | Sending image generation request to API...
+2025-10-25 13:06:32 | DEBUG    | core.gemini:generate_image:320 | API response received
+2025-10-25 13:06:32 | INFO     | core.gemini:generate_image:346 | Image saved to: ./output/images/output/presentation_assets/slide_07_card_background.png
+2025-10-25 13:06:32 | DEBUG    | core.gemini:generate_image:347 | Image size: 1631021 bytes
+2025-10-25 13:06:32 | INFO     | __main__:generate_slide_7_assets:142 | Slide 7 assets generated successfully.
+2025-10-25 13:06:32 | INFO     | __main__:generate_slide_8_assets:146 | --- Generating assets for Slide 8: Storyboard ---
+2025-10-25 13:06:32 | INFO     | core.gemini:generate_image:301 | Starting image generation request
+2025-10-25 13:06:32 | DEBUG    | core.gemini:generate_image:302 | Original prompt: Cinematic shot, a young Vietnamese woman sitting in a modern apartment, looking thoughtfully at a re...
+2025-10-25 13:06:32 | DEBUG    | core.gemini:generate_image:303 | Model: gemini-2.5-flash-image-preview, n=1, aspect_ratio=16:9
+2025-10-25 13:06:32 | INFO     | core.gemini:generate_image:310 | Sending image generation request to API...
+2025-10-25 13:07:04 | DEBUG    | core.gemini:generate_image:320 | API response received
+2025-10-25 13:07:04 | INFO     | core.gemini:generate_image:346 | Image saved to: ./output/images/output/presentation_assets/slide_08_scene_1.png
+2025-10-25 13:07:04 | DEBUG    | core.gemini:generate_image:347 | Image size: 1338110 bytes
+2025-10-25 13:07:06 | INFO     | core.gemini:generate_image:301 | Starting image generation request
+2025-10-25 13:07:06 | DEBUG    | core.gemini:generate_image:302 | Original prompt: Magical realism, cinematic style. A glowing, golden sapling is seen growing out of a smartphone scre...
+2025-10-25 13:07:06 | DEBUG    | core.gemini:generate_image:303 | Model: gemini-2.5-flash-image-preview, n=1, aspect_ratio=16:9
+2025-10-25 13:07:06 | INFO     | core.gemini:generate_image:310 | Sending image generation request to API...
+2025-10-25 13:07:45 | DEBUG    | core.gemini:generate_image:320 | API response received
+2025-10-25 13:07:45 | INFO     | core.gemini:generate_image:346 | Image saved to: ./output/images/output/presentation_assets/slide_08_scene_2.png
+2025-10-25 13:07:45 | DEBUG    | core.gemini:generate_image:347 | Image size: 1397879 bytes
+2025-10-25 13:07:47 | INFO     | core.gemini:generate_image:301 | Starting image generation request
+2025-10-25 13:07:47 | DEBUG    | core.gemini:generate_image:302 | Original prompt: Cinematic shot, the same young woman from scene 1 is now looking out her window with a confident and...
+2025-10-25 13:07:47 | DEBUG    | core.gemini:generate_image:303 | Model: gemini-2.5-flash-image-preview, n=1, aspect_ratio=16:9
+2025-10-25 13:07:47 | INFO     | core.gemini:generate_image:310 | Sending image generation request to API...
+2025-10-25 13:08:21 | DEBUG    | core.gemini:generate_image:320 | API response received
+2025-10-25 13:08:21 | INFO     | core.gemini:generate_image:346 | Image saved to: ./output/images/output/presentation_assets/slide_08_scene_3.png
+2025-10-25 13:08:21 | DEBUG    | core.gemini:generate_image:347 | Image size: 1364840 bytes
+2025-10-25 13:08:23 | INFO     | __main__:generate_slide_8_assets:164 | Generating voiceover for Slide 8...
+2025-10-25 13:08:23 | INFO     | core.gemini:text_to_speech:1029 | Starting text-to-speech request
+2025-10-25 13:08:23 | DEBUG    | core.gemini:text_to_speech:1030 | Text: Thưởng Tết hôm nay, gieo mầm Lộc Vàng cho ngày mai. Techcombank Sinh Lời Tự Động. Gieo Lộc hôm nay, ...
+2025-10-25 13:08:23 | DEBUG    | core.gemini:text_to_speech:1031 | Model: gemini-2.5-flash-preview-tts, Voice: Zephyr, Speed: 1.0
+2025-10-25 13:08:23 | INFO     | core.gemini:text_to_speech:1049 | Sending TTS request to API...
+2025-10-25 13:08:37 | ERROR    | core.gemini:text_to_speech:1070 | Error during text-to-speech: [Errno 2] No such file or directory: './output/audio/output/presentation_assets/slide_08_voiceover_demo.mp3'
+Traceback (most recent call last):
+
+  File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/generate_presentation_assets.py", line 291, in <module>
+    main()
+    └ <function main at 0x788ca29d84c0>
+
+  File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/generate_presentation_assets.py", line 278, in main
+    generate_slide_8_assets(client)
+    │                       └ <core.gemini.GeminiClient object at 0x788ca55b79a0>
+    └ <function generate_slide_8_assets at 0x788ca29d8280>
+
+  File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/generate_presentation_assets.py", line 167, in generate_slide_8_assets
+    client.text_to_speech(
+    │      └ <function GeminiClient.text_to_speech at 0x788ca2bc7eb0>
+    └ <core.gemini.GeminiClient object at 0x788ca55b79a0>
+
+> File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/core/gemini.py", line 1060, in text_to_speech
+    response.stream_to_file(file_path)
+    │        │              └ './output/audio/output/presentation_assets/slide_08_voiceover_demo.mp3'
+    │        └ <function HttpxBinaryResponseContent.stream_to_file at 0x788ca2f5c040>
+    └ <openai._legacy_response.HttpxBinaryResponseContent object at 0x788ca2527760>
+
+  File "/home/chuongphung/miniconda3/envs/ai-thucchien/lib/python3.10/site-packages/typing_extensions.py", line 3004, in wrapper
+    return arg(*args, **kwargs)
+           │    │       └ {}
+           │    └ (<openai._legacy_response.HttpxBinaryResponseContent object at 0x788ca2527760>, './output/audio/output/presentation_assets/sl...
+           └ <function HttpxBinaryResponseContent.stream_to_file at 0x788ca2f43f40>
+  File "/home/chuongphung/miniconda3/envs/ai-thucchien/lib/python3.10/site-packages/openai/_legacy_response.py", line 451, in stream_to_file
+    with open(file, mode="wb") as f:
+              └ './output/audio/output/presentation_assets/slide_08_voiceover_demo.mp3'
+
+FileNotFoundError: [Errno 2] No such file or directory: './output/audio/output/presentation_assets/slide_08_voiceover_demo.mp3'
+2025-10-25 13:08:37 | ERROR    | __main__:main:288 | An error occurred during asset generation: [Errno 2] No such file or directory: './output/audio/output/presentation_assets/slide_08_voiceover_demo.mp3'
+Traceback (most recent call last):
+
+  File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/generate_presentation_assets.py", line 291, in <module>
+    main()
+    └ <function main at 0x788ca29d84c0>
+
+> File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/generate_presentation_assets.py", line 278, in main
+    generate_slide_8_assets(client)
+    │                       └ <core.gemini.GeminiClient object at 0x788ca55b79a0>
+    └ <function generate_slide_8_assets at 0x788ca29d8280>
+
+  File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/generate_presentation_assets.py", line 167, in generate_slide_8_assets
+    client.text_to_speech(
+    │      └ <function GeminiClient.text_to_speech at 0x788ca2bc7eb0>
+    └ <core.gemini.GeminiClient object at 0x788ca55b79a0>
+
+  File "/home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/core/gemini.py", line 1060, in text_to_speech
+    response.stream_to_file(file_path)
+    │        │              └ './output/audio/output/presentation_assets/slide_08_voiceover_demo.mp3'
+    │        └ <function HttpxBinaryResponseContent.stream_to_file at 0x788ca2f5c040>
+    └ <openai._legacy_response.HttpxBinaryResponseContent object at 0x788ca2527760>
+
+  File "/home/chuongphung/miniconda3/envs/ai-thucchien/lib/python3.10/site-packages/typing_extensions.py", line 3004, in wrapper
+    return arg(*args, **kwargs)
+           │    │       └ {}
+           │    └ (<openai._legacy_response.HttpxBinaryResponseContent object at 0x788ca2527760>, './output/audio/output/presentation_assets/sl...
+           └ <function HttpxBinaryResponseContent.stream_to_file at 0x788ca2f43f40>
+  File "/home/chuongphung/miniconda3/envs/ai-thucchien/lib/python3.10/site-packages/openai/_legacy_response.py", line 451, in stream_to_file
+    with open(file, mode="wb") as f:
+              └ './output/audio/output/presentation_assets/slide_08_voiceover_demo.mp3'
+
+FileNotFoundError: [Errno 2] No such file or directory: './output/audio/output/presentation_assets/slide_08_voiceover_demo.mp3'
+2025-10-25 13:10:03 | INFO     | __main__:main:260 | =====================================================
+2025-10-25 13:10:03 | INFO     | __main__:main:261 | Starting Presentation Asset Generation for Techcombank
+2025-10-25 13:10:03 | INFO     | __main__:main:262 | =====================================================
+2025-10-25 13:10:03 | INFO     | __main__:main:265 | Assets will be saved in: /home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/output/presentation_assets
+2025-10-25 13:10:03 | INFO     | core.gemini:__init__:43 | Initializing GeminiClient with model: gemini-2.5-flash
+2025-10-25 13:10:03 | DEBUG    | core.gemini:__init__:44 | Base URL: https://api.thucchien.ai
+2025-10-25 13:10:03 | INFO     | core.gemini:__init__:51 | GeminiClient initialized successfully
+2025-10-25 13:10:03 | INFO     | __main__:generate_slide_7_assets:129 | --- Generating assets for Slide 7: Communication Channels ---
+2025-10-25 13:10:03 | INFO     | core.gemini:generate_image:301 | Starting image generation request
+2025-10-25 13:10:03 | DEBUG    | core.gemini:generate_image:302 | Original prompt: 
+    A beautiful, elegant background for a Tet greeting card. Features traditional Vietnamese Tet pa...
+2025-10-25 13:10:03 | DEBUG    | core.gemini:generate_image:303 | Model: gemini-2.5-flash-image-preview, n=1, aspect_ratio=9:16
+2025-10-25 13:10:03 | INFO     | core.gemini:generate_image:310 | Sending image generation request to API...
+2025-10-25 13:10:10 | DEBUG    | core.gemini:generate_image:320 | API response received
+2025-10-25 13:10:10 | INFO     | core.gemini:generate_image:346 | Image saved to: ./output/images/output/presentation_assets/slide_07_card_background.png
+2025-10-25 13:10:10 | DEBUG    | core.gemini:generate_image:347 | Image size: 1667354 bytes
+2025-10-25 13:10:10 | INFO     | __main__:generate_slide_7_assets:142 | Slide 7 assets generated successfully.
+2025-10-25 13:10:10 | INFO     | __main__:generate_slide_8_assets:146 | --- Generating assets for Slide 8: Storyboard ---
+2025-10-25 13:10:10 | INFO     | core.gemini:generate_image:301 | Starting image generation request
+2025-10-25 13:10:10 | DEBUG    | core.gemini:generate_image:302 | Original prompt: Cinematic shot, a young Vietnamese woman sitting in a modern apartment, looking thoughtfully at a re...
+2025-10-25 13:10:10 | DEBUG    | core.gemini:generate_image:303 | Model: gemini-2.5-flash-image-preview, n=1, aspect_ratio=16:9
+2025-10-25 13:10:10 | INFO     | core.gemini:generate_image:310 | Sending image generation request to API...
+2025-10-25 13:10:19 | DEBUG    | core.gemini:generate_image:320 | API response received
+2025-10-25 13:10:19 | INFO     | core.gemini:generate_image:346 | Image saved to: ./output/images/output/presentation_assets/slide_08_scene_1.png
+2025-10-25 13:10:19 | DEBUG    | core.gemini:generate_image:347 | Image size: 1357399 bytes
+2025-10-25 13:10:21 | INFO     | core.gemini:generate_image:301 | Starting image generation request
+2025-10-25 13:10:21 | DEBUG    | core.gemini:generate_image:302 | Original prompt: Magical realism, cinematic style. A glowing, golden sapling is seen growing out of a smartphone scre...
+2025-10-25 13:10:21 | DEBUG    | core.gemini:generate_image:303 | Model: gemini-2.5-flash-image-preview, n=1, aspect_ratio=16:9
+2025-10-25 13:10:21 | INFO     | core.gemini:generate_image:310 | Sending image generation request to API...
+2025-10-25 13:10:33 | DEBUG    | core.gemini:generate_image:320 | API response received
+2025-10-25 13:10:33 | INFO     | core.gemini:generate_image:346 | Image saved to: ./output/images/output/presentation_assets/slide_08_scene_2.png
+2025-10-25 13:10:33 | DEBUG    | core.gemini:generate_image:347 | Image size: 1387714 bytes
+2025-10-25 13:10:35 | INFO     | core.gemini:generate_image:301 | Starting image generation request
+2025-10-25 13:10:35 | DEBUG    | core.gemini:generate_image:302 | Original prompt: Cinematic shot, the same young woman from scene 1 is now looking out her window with a confident and...
+2025-10-25 13:10:35 | DEBUG    | core.gemini:generate_image:303 | Model: gemini-2.5-flash-image-preview, n=1, aspect_ratio=16:9
+2025-10-25 13:10:35 | INFO     | core.gemini:generate_image:310 | Sending image generation request to API...
+2025-10-25 13:10:42 | DEBUG    | core.gemini:generate_image:320 | API response received
+2025-10-25 13:10:42 | INFO     | core.gemini:generate_image:346 | Image saved to: ./output/images/output/presentation_assets/slide_08_scene_3.png
+2025-10-25 13:10:42 | DEBUG    | core.gemini:generate_image:347 | Image size: 1280314 bytes
+2025-10-25 13:10:44 | INFO     | __main__:generate_slide_8_assets:164 | Generating voiceover for Slide 8...
+2025-10-25 13:10:44 | INFO     | core.gemini:text_to_speech:1029 | Starting text-to-speech request
+2025-10-25 13:10:44 | DEBUG    | core.gemini:text_to_speech:1030 | Text: Thưởng Tết hôm nay, gieo mầm Lộc Vàng cho ngày mai. Techcombank Sinh Lời Tự Động. Gieo Lộc hôm nay, ...
+2025-10-25 13:10:44 | DEBUG    | core.gemini:text_to_speech:1031 | Model: gemini-2.5-flash-preview-tts, Voice: Zephyr, Speed: 1.0
+2025-10-25 13:10:44 | INFO     | core.gemini:text_to_speech:1049 | Sending TTS request to API...
+2025-10-25 13:10:50 | INFO     | core.gemini:text_to_speech:1064 | Audio saved to: ./output/audio/output/presentation_assets/slide_08_voiceover_demo.mp3
+2025-10-25 13:10:50 | DEBUG    | core.gemini:text_to_speech:1065 | Audio file size: 434490 bytes (424.31 KB)
+2025-10-25 13:10:50 | INFO     | __main__:generate_slide_8_assets:173 | Slide 8 assets generated successfully.
+2025-10-25 13:10:50 | INFO     | __main__:generate_slide_9_assets:177 | --- Generating assets for Slide 9: AI Experience Mockup ---
+2025-10-25 13:10:50 | INFO     | core.gemini:generate_image:301 | Starting image generation request
+2025-10-25 13:10:50 | DEBUG    | core.gemini:generate_image:302 | Original prompt: 
+    A beautiful, elegant background for a Tet greeting card, inspired by the user's wish for 'an kh...
+2025-10-25 13:10:50 | DEBUG    | core.gemini:generate_image:303 | Model: gemini-2.5-flash-image-preview, n=1, aspect_ratio=9:16
+2025-10-25 13:10:50 | INFO     | core.gemini:generate_image:310 | Sending image generation request to API...
+2025-10-25 13:10:58 | DEBUG    | core.gemini:generate_image:320 | API response received
+2025-10-25 13:10:58 | INFO     | core.gemini:generate_image:346 | Image saved to: ./output/images/output/presentation_assets/slide_09_card_background.png
+2025-10-25 13:10:58 | DEBUG    | core.gemini:generate_image:347 | Image size: 1357761 bytes
+2025-10-25 13:10:58 | INFO     | __main__:generate_slide_9_assets:190 | Generated card background at: output/presentation_assets/slide_09_card_background.png
+2025-10-25 13:10:58 | INFO     | __main__:generate_slide_9_assets:193 | Generating 'câu đối' text...
+2025-10-25 13:10:58 | INFO     | core.gemini:chat:175 | Starting chat request
+2025-10-25 13:10:58 | DEBUG    | core.gemini:chat:176 | User message: Based on the name 'Nguyễn An' and the wish 'Năm mới an khang', create a short, meaningful, and rhymi...
+2025-10-25 13:10:58 | INFO     | core.gemini:chat:206 | Sending request to API...
+2025-10-25 13:11:08 | DEBUG    | core.gemini:chat:219 | Finish reason: stop
+2025-10-25 13:11:08 | DEBUG    | core.gemini:chat:236 | Content length: 558 characters
+2025-10-25 13:11:08 | INFO     | __main__:generate_slide_9_assets:196 | Generated 'câu đối': Chắc chắn rồi, đây là một câu đối ngắn gọn, ý nghĩa và vần điệu cho "Nguyễn An" với lời chúc "Năm mới an khang":
+
+**Xuân về An phúc đong đầy,**
+**Khang thịnh tài lộc sum vầy.**
+
+**Giải thích:**
+*   **An phúc:** Lấy từ chữ "An" trong tên Nguyễn An, nghĩa là an lành và hạnh phúc.
+*   **Đong đầy:** Diễn tả sự tràn đầy, sung túc.
+*   **Khang thịnh:** Lấy từ chữ "Khang" trong "an khang", nghĩa là khỏe mạnh và thịnh vượng.
+*   **Sum vầy:** Gợi lên hình ảnh gia đình đoàn tụ, sung túc, mọi điều tốt đẹp tụ họp.
+*   **Vần điệu:** "đầy" và "vầy" tạo vần hoàn hảo.
+2025-10-25 13:11:08 | INFO     | __main__:generate_slide_9_assets:199 | --- ACTION REQUIRED for Slide 9 Completion ---
+2025-10-25 13:11:08 | INFO     | __main__:generate_slide_10_assets:240 | --- Generating assets for Slide 10: Thank You ---
+2025-10-25 13:11:08 | WARNING  | __main__:generate_slide_10_assets:244 | Slide 1 background not found, skipping slide 10 edited visual.
+2025-10-25 13:11:08 | INFO     | __main__:main:282 | =====================================================
+2025-10-25 13:11:08 | INFO     | __main__:main:283 | All primary assets have been generated successfully!
+2025-10-25 13:11:08 | INFO     | __main__:main:284 | Please see the instructions for completing Slide 9.
+2025-10-25 13:11:08 | INFO     | __main__:main:285 | =====================================================
+2025-10-25 14:03:53 | INFO     | __main__:main:276 | =====================================================
+2025-10-25 14:03:53 | INFO     | __main__:main:277 | Starting Presentation Asset Generation for Techcombank
+2025-10-25 14:03:53 | INFO     | __main__:main:278 | =====================================================
+2025-10-25 14:03:53 | INFO     | __main__:main:281 | Assets will be saved in: /home/chuongphung/Projects/ai-thucchien-thi/ai-thucchien-thi/aithucchien/output/presentation_assets
+2025-10-25 14:03:53 | INFO     | core.gemini:__init__:43 | Initializing GeminiClient with model: gemini-2.5-flash
+2025-10-25 14:03:53 | DEBUG    | core.gemini:__init__:44 | Base URL: https://api.thucchien.ai
+2025-10-25 14:03:53 | INFO     | core.gemini:__init__:51 | GeminiClient initialized successfully
+2025-10-25 14:03:53 | INFO     | __main__:generate_slide_7_assets:129 | --- Generating assets for Slide 7: Communication Channels & AI Mockup ---
+2025-10-25 14:03:53 | INFO     | core.gemini:generate_image:301 | Starting image generation request
+2025-10-25 14:03:53 | DEBUG    | core.gemini:generate_image:302 | Original prompt: 
+    A clean and modern mind map illustration for a marketing presentation. The central node is a re...
+2025-10-25 14:03:53 | DEBUG    | core.gemini:generate_image:303 | Model: gemini-2.5-flash-image-preview, n=1, aspect_ratio=4:3
+2025-10-25 14:03:53 | INFO     | core.gemini:generate_image:310 | Sending image generation request to API...
+2025-10-25 14:04:00 | DEBUG    | core.gemini:generate_image:320 | API response received
+2025-10-25 14:04:00 | INFO     | core.gemini:generate_image:346 | Image saved to: ./output/images/output/presentation_assets/slide_07_mindmap.png
+2025-10-25 14:04:00 | DEBUG    | core.gemini:generate_image:347 | Image size: 316734 bytes
+2025-10-25 14:04:00 | INFO     | __main__:generate_slide_7_assets:142 | Generated mind map at: output/presentation_assets/slide_07_mindmap.png
+2025-10-25 14:04:02 | INFO     | core.gemini:generate_image_gemini_content:443 | Starting Gemini generateContent image request
+2025-10-25 14:04:02 | DEBUG    | core.gemini:generate_image_gemini_content:444 | Original prompt (preview): 
+    A high-fidelity UI mockup of a mobile app screen. The feature is titled 'Tạo Lời Chúc Tết Thịnh Vượng'. The screen ...
+2025-10-25 14:04:19 | DEBUG    | core.gemini:generate_image_gemini_content:475 | Gemini REST response keys: ['candidates', 'usageMetadata', 'modelVersion', 'responseId']
+2025-10-25 14:04:19 | DEBUG    | core.gemini:generate_image_gemini_content:498 | Checking part 1 for inlineData, keys: ['text']
+2025-10-25 14:04:19 | DEBUG    | core.gemini:generate_image_gemini_content:498 | Checking part 2 for inlineData, keys: ['inlineData']
+2025-10-25 14:04:19 | DEBUG    | core.gemini:generate_image_gemini_content:504 | Found inlineData in part 2
+2025-10-25 14:04:19 | INFO     | core.gemini:generate_image_gemini_content:527 | Gemini content image saved to: ./output/images/output/presentation_assets/slide_07_ui_mockup.png
+2025-10-25 14:04:19 | DEBUG    | core.gemini:generate_image_gemini_content:528 | Saved image size: 957005 bytes, mime: image/png
+2025-10-25 14:04:19 | INFO     | __main__:generate_slide_7_assets:156 | Generated UI mockup at: output/presentation_assets/slide_07_ui_mockup.png
+2025-10-25 14:04:19 | INFO     | __main__:generate_slide_7_assets:158 | Slide 7 assets generated successfully.
+2025-10-25 14:04:19 | INFO     | __main__:main:298 | =====================================================
+2025-10-25 14:04:19 | INFO     | __main__:main:299 | All primary assets have been generated successfully!
+2025-10-25 14:04:19 | INFO     | __main__:main:300 | Please see the instructions for completing Slide 9.
+2025-10-25 14:04:19 | INFO     | __main__:main:301 | =====================================================
